@@ -1,8 +1,10 @@
 ### Hi, I'm Fahad Billah
 
-**Software Engineer & Agentic AI Builder** focused on turning autonomous AI workflows into disciplined, production-grade software engineering.
+**Full-Stack Cloud Engineer & Enterprise AI Adoption Lead** (12+ years industry experience, UK) — focused on turning autonomous AI workflows into disciplined, production-grade software engineering.
 
-Most of my recent work (~2,000 contributions over the past year) lives in private repositories — powered by **Context Engineering**, **Harness Engineering**, **Spec-Driven Development**, and **MCP toolchains** that compress build cycles dramatically without sacrificing engineering rigor.
+Most of my recent building (~2,000 contributions over the past year) lives in private repositories — powered by **Context Engineering**, **Harness Engineering**, **Spec-Driven Development**, and **custom MCP toolchains** that compress delivery cycles across engineering, QA, and product workflows without sacrificing rigor.
+
+> *"Simple primitives compose reliable, deterministic systems."*
 
 ---
 
@@ -16,9 +18,10 @@ flowchart LR
     M --> P["5. Ship — Verified PRs"]
 ```
 
-- **Context Engineering** — Authoring `AGENTS.md` project constitutions, domain glossaries, and composable agent skills so AI models work with architectural consistency across complex codebases.
-- **Harness Engineering** — Wrapping autonomous agents in deterministic feedback loops: strict git safety hooks, secret scanning, type/lint/commit gates, and automated acceptance tests.
-- **Agentic Workflows & MCPs** — End-to-end pipelines (`feature spec → UI/API synthesis → verification → release`) connected to cloud infrastructure, design systems, and developer tooling via Model Context Protocol servers.
+- **Context Engineering** — Authoring `AGENTS.md` project constitutions, domain glossaries, and composable agent skills so AI models operate with architectural consistency across complex codebases.
+- **Harness Engineering** — Wrapping autonomous agents in deterministic feedback loops: strict git safety hooks, secret scanning, type/lint/commit gates, and automated BDD/acceptance tests.
+- **Agentic Workflows & Custom MCPs** — End-to-end pipelines (`feature spec → UI/API synthesis → verification → release`) and custom Model Context Protocol servers connecting AI agents to product portals, cloud platforms, and developer toolchains.
+- **Enterprise AI Adoption** — Scaling Gen AI-first engineering workflows across Dev, QA, and BA teams to accelerate PR reviews, automated testing, and product delivery.
 
 ---
 
@@ -27,7 +30,7 @@ flowchart LR
 - **Cross-Platform Wearable & Voice-First App** — Hands-free, low-latency interactive experience built across mobile, audio devices, and smart wearables.
 - **Mosque & Community Management App** — Multi-role operational platform covering schedules, administration, and community workflows.
 - **React Component Library & Adaptive Design System** — Accessible, zero-runtime-overhead UI system built on an 8px spatial grid and wired directly into spec-to-UI agentic workflows.
-- **AI-Assisted Engineering & Document Intelligence** — Domain-specific AI assistants for CAD/BIM workflows, 3D/visual inspection, and structured document processing.
+- **AI-Assisted Engineering & Document Intelligence** — Domain-specific AI assistants for CAD/BIM workflows, 3D/visual inspection, and automated document/OCR pipelines.
 - **Spec-Driven RBAC & Multi-Role Web Platforms** — Authorization-first TypeScript architectures generated and verified against Gherkin BDD specifications inside strict engineering harnesses.
 
 ---
@@ -36,6 +39,10 @@ flowchart LR
 
 | Layer | Technologies |
 | :--- | :--- |
-| **Agentic & AI** | Context Engineering, Harness Engineering, Custom Agent Skills, MCP Servers, Spec-Driven BDD (Gherkin / Cucumber) |
-| **Languages & Frameworks** | TypeScript, Python, React 19, Node.js, GraphQL Federation, Astro |
-| **Platform & Delivery** | Cloudflare Workers, AWS, Docker, Firebase, Turborepo, GitHub Actions, Git Guardrails |
+| **Agentic & AI** | Context Engineering, Harness Engineering, Custom Agent Skills, MCP Servers, Spec-Driven BDD (Gherkin / Cucumber), AWS Certified AI Practitioner |
+| **Full-Stack & APIs** | TypeScript, Node.js, React 19, Python, GraphQL Federation & Schema Governance, Astro |
+| **Cloud & Delivery** | AWS (EKS, Lambda, CDK, Step Functions, Textract), Cloudflare Workers, Kubernetes, Docker, Turborepo, GitHub Actions, Git Guardrails |
+
+---
+
+[LinkedIn](https://www.linkedin.com/in/fahadbillah/) · [Portfolio](https://fahadbillah.com)
