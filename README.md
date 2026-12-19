@@ -8,23 +8,6 @@ Most of my recent building (~2,000 contributions over the past year) lives in pr
 
 ---
 
-### How I Build with Agentic AI
-
-```mermaid
-flowchart LR
-    S["1. Spec — BDD & Issues"] --> C["2. Context — AGENTS.md & Skills"]
-    C --> H["3. Harness — Hooks, Lint & Tests"]
-    H --> M["4. MCP — Tools & Cloud APIs"]
-    M --> P["5. Ship — Verified PRs"]
-```
-
-- **Context Engineering** — Authoring `AGENTS.md` project constitutions, domain glossaries, and composable agent skills so AI models operate with architectural consistency across complex codebases.
-- **Harness Engineering** — Wrapping autonomous agents in deterministic feedback loops: strict git safety hooks, secret scanning, type/lint/commit gates, and automated BDD/acceptance tests.
-- **Agentic Workflows & Custom MCPs** — End-to-end pipelines (`feature spec → UI/API synthesis → verification → release`) and custom Model Context Protocol servers connecting AI agents to product portals, cloud platforms, and developer toolchains.
-- **Enterprise AI Adoption** — Scaling Gen AI-first engineering workflows across Dev, QA, and BA teams to accelerate PR reviews, automated testing, and product delivery.
-
----
-
 ### What I'm Building
 
 - **Cross-Platform Wearable & Voice-First App** — Hands-free, low-latency interactive experience built across mobile, audio devices, and smart wearables.
